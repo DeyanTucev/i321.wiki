@@ -49,4 +49,4 @@ La vérification s'est faite avec la commande npm -v :
 <img width="269" height="58" alt="Capture d'écran 2025-08-19 094002" src="https://github.com/user-attachments/assets/351d969c-7267-4ea1-b743-949630e6dbe3" />
 
 ### Votre environnement est maintenant prêt à être utilisé.
-les fautes ont été corrigées avec DeepSeek
+les fautes d'orthographe et grammaire ont été corrigées avec DeepSeek
