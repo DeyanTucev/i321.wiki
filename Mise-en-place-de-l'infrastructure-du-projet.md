@@ -24,21 +24,22 @@ exécutez la commande
     ├── index.pug
     └── layout.pug
 ```
-Retirez de dossier "views" ainsi que les fichiers qu'il contient 
+Modifiez l'arborescence pour que ça ressemble au schéma ci-dessous
 ### résultat final:
 ```
 ├── app.js
-├── bin
-│   └── www
+├── .env
 ├── package.json
-├── public
-│   ├── images
-│   ├── javascripts
-│   └── stylesheets
-│       └── style.css
+├── server.js
+├── controllers
+│   ├── ingredientController
+│   └── pizzaController
+├── package.json
+├── middleware
+│   └── errorHandler.js
 └── routes
     ├── index.js
-    └── users.js
+    └── pizzas.js
 ```
 
 retirez tout ce qui se trouve dans votre app.js et replacez le par ça : 
